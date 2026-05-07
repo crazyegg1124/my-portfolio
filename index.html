@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>Portfolio | Space Elegance</title>
+    <meta
+      name="description"
+      content="우주같은 분위기의 우아한 개인 포트폴리오. 프로젝트, 소개, 연락 폼까지 한 페이지로 구성."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">본문으로 건너뛰기</a>
+
+    <header class="header" data-elevate>
+      <div class="container header__inner">
+        <a class="brand" href="#top" aria-label="홈으로">
+          <span class="brand__mark" aria-hidden="true">
+            <img class="brand__logo" src="./logo.svg" alt="" />
+          </span>
+          <span class="brand__text">NOVA</span>
+        </a>
+
+        <button class="navToggle" type="button" aria-expanded="false" aria-controls="nav">
+          <span class="navToggle__icon" aria-hidden="true"></span>
+          <span class="srOnly">메뉴 열기</span>
+        </button>
+
+        <nav class="nav" id="nav" aria-label="주요 내비게이션">
+          <a class="nav__link" href="#about">About</a>
+          <a class="nav__link" href="#projects">Projects</a>
+          <a class="nav__link" href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-label="히어로 섹션">
+        <canvas class="stars" id="stars" aria-hidden="true"></canvas>
+        <div class="hero__glow" aria-hidden="true"></div>
+        <div class="container hero__inner">
+          <div class="hero__copy">
+            <p class="badge">
+              <span class="badge__dot" aria-hidden="true"></span>
+              Space · Minimal · Elegant
+            </p>
+            <h1 class="hero__title">
+              우주처럼 깊고,<br />
+              우아하게 완성하는 <span class="grad">웹 경험</span>
+            </h1>
+            <p class="hero__sub">
+              브랜드 감도와 성능을 함께 챙기는 프론트엔드 포트폴리오입니다. 반응형, 접근성,
+              인터랙션을 기본으로 설계합니다.
+            </p>
+
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#projects">프로젝트 보기</a>
+              <a class="btn btn--ghost" href="#contact">연락하기</a>
+            </div>
+
+            <dl class="hero__meta" aria-label="요약 정보">
+              <div class="hero__metaItem">
+                <dt>Focus</dt>
+                <dd>UI Engineering</dd>
+              </div>
+              <div class="hero__metaItem">
+                <dt>Stack</dt>
+                <dd>HTML · CSS · JS</dd>
+              </div>
+              <div class="hero__metaItem">
+                <dt>Region</dt>
+                <dd>Seoul / Remote</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero__visual" aria-hidden="true">
+            <div class="orb orb--a"></div>
+            <div class="orb orb--b"></div>
+            <div class="glassCard">
+              <div class="glassCard__top">
+                <span class="pill">Featured</span>
+                <span class="pill pill--muted">2026</span>
+              </div>
+              <div class="glassCard__main">
+                <div class="stat">
+                  <div class="stat__label">Design</div>
+                  <div class="stat__value">Elegant</div>
+                </div>
+                <div class="stat">
+                  <div class="stat__label">Motion</div>
+                  <div class="stat__value">Subtle</div>
+                </div>
+                <div class="stat">
+                  <div class="stat__label">Build</div>
+                  <div class="stat__value">Fast</div>
+                </div>
+              </div>
+              <div class="glassCard__bar">
+                <span class="spark"></span>
+                <span class="spark"></span>
+                <span class="spark"></span>
+                <span class="spark"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">About</h2>
+            <p class="section__desc">
+              심플하지만 강한 인상을 주는 인터페이스, 그리고 깔끔한 코드 품질을 중요하게 생각합니다.
+            </p>
+          </div>
+
+          <div class="aboutGrid">
+            <article class="panel">
+              <h3 class="panel__title">제가 만드는 UI</h3>
+              <p class="panel__body">
+                시선이 머무르는 곳에 빛이 흐르듯, 중요한 정보는 강조하고 나머지는 자연스럽게 정리합니다.
+              </p>
+              <ul class="chips" aria-label="키워드">
+                <li class="chip">반응형</li>
+                <li class="chip">접근성</li>
+                <li class="chip">마이크로 인터랙션</li>
+              </ul>
+            </article>
+
+            <article class="panel">
+              <h3 class="panel__title">작업 방식</h3>
+              <p class="panel__body">
+                설계 → 구현 → 검증 순서로, 작은 단위로 완성도를 쌓아 올립니다. 속도만큼 디테일을 지킵니다.
+              </p>
+              <div class="kpi">
+                <div class="kpi__item">
+                  <div class="kpi__num">3+</div>
+                  <div class="kpi__label">Projects</div>
+                </div>
+                <div class="kpi__item">
+                  <div class="kpi__num">A11y</div>
+                  <div class="kpi__label">Friendly</div>
+                </div>
+                <div class="kpi__item">
+                  <div class="kpi__num">Perf</div>
+                  <div class="kpi__label">Mindset</div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Projects</h2>
+            <p class="section__desc">카드 형태로 3개의 프로젝트를 배치했습니다. 링크는 원하는 주소로 바꿔주세요.</p>
+          </div>
+
+          <div class="cards" role="list">
+            <article class="card" role="listitem">
+              <div class="card__top">
+                <h3 class="card__title">Nebula Dashboard</h3>
+                <p class="card__tag">Data · UI</p>
+              </div>
+              <p class="card__body">
+                다크 톤 기반의 대시보드. 정보 밀도는 높이고, 여백과 계층 구조로 가독성을 확보했습니다.
+              </p>
+              <ul class="card__list" aria-label="핵심 기능">
+                <li>컴포넌트 기반 UI</li>
+                <li>키보드 내비게이션</li>
+                <li>반응형 그리드</li>
+              </ul>
+              <div class="card__actions">
+                <a class="link" href="#" target="_blank" rel="noreferrer">Live</a>
+                <a class="link link--muted" href="#" target="_blank" rel="noreferrer">Code</a>
+              </div>
+            </article>
+
+            <article class="card" role="listitem">
+              <div class="card__top">
+                <h3 class="card__title">Lunar Landing Page</h3>
+                <p class="card__tag">Brand · Motion</p>
+              </div>
+              <p class="card__body">
+                섬세한 글로우와 블러를 활용해 프리미엄 톤을 만든 랜딩 페이지. 스크롤 모션은 최소로, 인상은 크게.
+              </p>
+              <ul class="card__list" aria-label="핵심 기능">
+                <li>히어로 스타필드</li>
+                <li>스크롤 스냅 느낌의 섹션</li>
+                <li>호버 마이크로 모션</li>
+              </ul>
+              <div class="card__actions">
+                <a class="link" href="#" target="_blank" rel="noreferrer">Live</a>
+                <a class="link link--muted" href="#" target="_blank" rel="noreferrer">Case Study</a>
+              </div>
+            </article>
+
+            <article class="card" role="listitem">
+              <div class="card__top">
+                <h3 class="card__title">Stellar Form System</h3>
+                <p class="card__tag">UX · A11y</p>
+              </div>
+              <p class="card__body">
+                입력 경험을 부드럽게 만드는 폼 컴포넌트 세트. 상태 메시지, 포커스 스타일, 검증 흐름을 정리했습니다.
+              </p>
+              <ul class="card__list" aria-label="핵심 기능">
+                <li>검증/에러 UX</li>
+                <li>명확한 포커스 링</li>
+                <li>모바일 최적화</li>
+              </ul>
+              <div class="card__actions">
+                <a class="link" href="#" target="_blank" rel="noreferrer">Docs</a>
+                <a class="link link--muted" href="#" target="_blank" rel="noreferrer">Code</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Contact</h2>
+            <p class="section__desc">
+              아래 폼은 데모용이며, 전송 버튼을 누르면 프론트에서 유효성 검사 후 안내 메시지를 보여줍니다.
+            </p>
+          </div>
+
+          <div class="contactGrid">
+            <div class="panel panel--soft">
+              <h3 class="panel__title">연락처</h3>
+              <p class="panel__body">
+                빠른 답장이 필요하면 이메일로 연락 주세요. 아래 정보는 원하는 값으로 교체하세요.
+              </p>
+
+              <div class="contactList" aria-label="연락 정보">
+                <a class="contactItem" href="mailto:hello@example.com">
+                  <span class="contactItem__k">Email</span>
+                  <span class="contactItem__v">hello@example.com</span>
+                </a>
+                <a class="contactItem" href="#" target="_blank" rel="noreferrer">
+                  <span class="contactItem__k">GitHub</span>
+                  <span class="contactItem__v">github.com/yourname</span>
+                </a>
+                <a class="contactItem" href="#" target="_blank" rel="noreferrer">
+                  <span class="contactItem__k">LinkedIn</span>
+                  <span class="contactItem__v">linkedin.com/in/yourname</span>
+                </a>
+              </div>
+            </div>
+
+            <form class="form" id="contactForm" novalidate>
+              <div class="field">
+                <label class="label" for="name">이름</label>
+                <input class="input" id="name" name="name" type="text" autocomplete="name" required />
+                <p class="hint" data-error-for="name" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label class="label" for="email">이메일</label>
+                <input
+                  class="input"
+                  id="email"
+                  name="email"
+                  type="email"
+                  inputmode="email"
+                  autocomplete="email"
+                  required
+                />
+                <p class="hint" data-error-for="email" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label class="label" for="message">메시지</label>
+                <textarea
+                  class="textarea"
+                  id="message"
+                  name="message"
+                  rows="6"
+                  required
+                  placeholder="간단히 내용과 목적을 적어주세요."
+                ></textarea>
+                <p class="hint" data-error-for="message" aria-live="polite"></p>
+              </div>
+
+              <div class="form__actions">
+                <button class="btn btn--primary" type="submit">보내기</button>
+                <button class="btn btn--ghost" type="button" id="fillDemo">데모 자동 입력</button>
+              </div>
+
+              <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p class="footer__text">© <span id="year"></span> NOVA. Crafted in a cosmic mood.</p>
+        <a class="footer__top" href="#top">Back to top</a>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>

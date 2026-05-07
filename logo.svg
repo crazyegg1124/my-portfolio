@@ -1,0 +1,28 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gOrb" x1="20" y1="14" x2="80" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A7B7FF" />
+      <stop offset="0.52" stop-color="#D9A6FF" />
+      <stop offset="1" stop-color="#7FF1FF" />
+    </linearGradient>
+    <radialGradient id="gCore" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(47.5 48) rotate(90) scale(20)">
+      <stop stop-color="#EEF3FF" stop-opacity="0.98" />
+      <stop offset="1" stop-color="#AFC3FF" stop-opacity="0.74" />
+    </radialGradient>
+    <filter id="fGlow" x="0" y="0" width="96" height="96" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="3.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g filter="url(#fGlow)">
+    <circle cx="47.5" cy="48" r="16.5" fill="url(#gCore)" />
+    <ellipse cx="47.5" cy="48" rx="34.5" ry="13.5" transform="rotate(-18 47.5 48)" stroke="url(#gOrb)" stroke-width="3.2"/>
+    <ellipse cx="47.5" cy="48" rx="25.8" ry="9.8" transform="rotate(-18 47.5 48)" stroke="url(#gOrb)" stroke-opacity="0.55" stroke-width="1.6"/>
+    <circle cx="74" cy="35" r="3.4" fill="#7FF1FF" />
+    <path d="M20.5 32.5L22.2 36.2L25.9 37.9L22.2 39.6L20.5 43.3L18.8 39.6L15.1 37.9L18.8 36.2L20.5 32.5Z" fill="#D9A6FF"/>
+  </g>
+</svg>
